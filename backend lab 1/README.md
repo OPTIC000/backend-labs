@@ -75,3 +75,8 @@ JavaScript Object Notation — текстовый формат обмена да
   ```
   ## 5. Вывод
   В ходе лабораторной работы была достигнута поставленная цель: освоена установка инструментов для бэкенд-разработки, создан и запущен минимальный веб-сервер, обрабатывающий GET-запросы, изучена концепция эндпоинтов и настроен автоматический перезапуск сервера.
+
+  <img width="1553" height="718" alt="image" src="https://github.com/user-attachments/assets/a571ff00-4e50-42c1-8c61-0a9440b794bd" />
+<img width="1438" height="718" alt="image" src="https://github.com/user-attachments/assets/e239f51f-43e1-4ded-8ecc-ea2530d869e0" />
+<img width="1438" height="810" alt="image" src="https://github.com/user-attachments/assets/0626dcf6-42eb-474d-b3d7-94ade67d3aa9" />
+
